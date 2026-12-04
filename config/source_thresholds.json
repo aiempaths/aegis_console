@@ -1,0 +1,54 @@
+{
+  "default": {
+    "MODERATE": 0.2,
+    "ELEVATED": 0.6,
+    "HIGH": 0.8
+  },
+  "sources": {
+    "f107": {
+      "MODERATE": 0.2,
+      "ELEVATED": 0.6,
+      "HIGH": 0.8
+    },
+    "geomag_dst": {
+      "MODERATE": 0.2,
+      "ELEVATED": 0.6,
+      "HIGH": 0.8
+    },
+    "geomag_kp": {
+      "MODERATE": 0.2,
+      "ELEVATED": 0.6,
+      "HIGH": 0.8
+    },
+    "coops_tide": {
+      "MODERATE": 0.2,
+      "ELEVATED": 0.6,
+      "HIGH": 0.8
+    },
+    "mlo_co2": {
+      "MODERATE": 0.2,
+      "ELEVATED": 0.6,
+      "HIGH": 0.8
+    },
+    "cosmic_oulu": {
+      "MODERATE": 0.2,
+      "ELEVATED": 0.6,
+      "HIGH": 0.8
+    },
+    "usgs_stream": {
+      "MODERATE": 0.2,
+      "ELEVATED": 0.6,
+      "HIGH": 0.8
+    },
+    "eu_grid_freq": {
+      "MODERATE": 0.2,
+      "ELEVATED": 0.6,
+      "HIGH": 0.8
+    },
+    "enso_oni": {
+      "MODERATE": 0.2,
+      "ELEVATED": 0.6,
+      "HIGH": 0.8
+    }
+  }
+}

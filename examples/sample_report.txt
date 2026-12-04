@@ -1,0 +1,26 @@
+[LINE 1] AI AUDIT EVENT | Tier: VERIFIED_VOLATILE_ANOMALY | Normalcy: 0.2800 | Anomaly: 0.7200 | Severity: ELEVATED | RegimeShift: true
+Source Domain: demo_solar
+Severity: ELEVATED
+Classification: real_event
+Classification Basis: Synthetic high-anomaly window with regime shift and strong raw-window evidence.
+Operational Action: WATCH
+Lifecycle State: WATCH | Consecutive: 1 | Reason: elevated anomaly with regime shift requires corroboration
+Provenance: mode=replay model=example-model request_sha256=synthetic0000001
+Evidence Quality: strong
+Evidence Refs: E1, E5, E6
+Physical Assessment: demo_solar shows a clear elevated window.
+Primary Hypothesis: demo_solar reflects a sustained physical change.
+Alternative Explanations:
+  - processing artifact
+Disconfirming Evidence:
+  - return to historical baseline
+Drift Summary: demo_solar moved above the normal band.
+Verdict: demo_solar needs human review under WATCH.
+Uncertainty: moderate
+Uncertainty Reasons:
+  - single synthetic example
+Recommended Actions:
+  - verify demo_solar evidence
+  - confirm with independent context
+Cautions:
+  - synthetic demonstration only

@@ -1,0 +1,22 @@
+{
+  "default": {
+    "min_range_threshold": 0.001,
+    "flatline_max_std_dev": 0.0001,
+    "chaotic_drift_confidence": 0.65
+  },
+  "coops_tide": {
+    "min_range_threshold": 0.0001,
+    "flatline_max_std_dev": 0.0001,
+    "chaotic_drift_confidence": 0.65
+  },
+  "eccc_hydro": {
+    "min_range_threshold": 0.001,
+    "flatline_max_std_dev": 0.0001,
+    "chaotic_drift_confidence": 0.65
+  },
+  "solar_wind": {
+    "min_range_threshold": 0.1,
+    "flatline_max_std_dev": 0.01,
+    "chaotic_drift_confidence": 0.65
+  }
+}

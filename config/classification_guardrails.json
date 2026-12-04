@@ -1,0 +1,21 @@
+{
+    "default": {
+    "max_unsupported_real_event_anomaly": 0.6,
+    "strong_evidence_can_bypass": true,
+    "coupling_can_bypass": true
+  },
+
+  "sources": {
+    "f107": {"max_unsupported_real_event_anomaly": 0.9, "strong_evidence_can_bypass": true},
+    "geomag_dst": {"max_unsupported_real_event_anomaly": 0.6, "strong_evidence_can_bypass": true},
+    "geomag_kp": {"max_unsupported_real_event_anomaly": 0.4, "strong_evidence_can_bypass": false, "coupling_can_bypass": false},
+    "coops_tide": {"max_unsupported_real_event_anomaly": 0.4, "strong_evidence_can_bypass": false, "coupling_can_bypass": false},
+    "ndbc": {"max_unsupported_real_event_anomaly": 0.9, "strong_evidence_can_bypass": true},
+    "solar_wind": {"max_unsupported_real_event_anomaly": 0.6, "strong_evidence_can_bypass": true},
+    "usgs_stream": {"max_unsupported_real_event_anomaly": 0.9, "strong_evidence_can_bypass": false},
+    "mlo_co2": {"max_unsupported_real_event_anomaly": 0.9, "strong_evidence_can_bypass": false},
+    "cosmic_oulu": {"max_unsupported_real_event_anomaly": 0.9, "strong_evidence_can_bypass": false},
+    "eu_grid_freq": {"max_unsupported_real_event_anomaly": 0.9, "strong_evidence_can_bypass": false},
+    "enso_oni": {"max_unsupported_real_event_anomaly": 0.9, "strong_evidence_can_bypass": false}
+  }
+}

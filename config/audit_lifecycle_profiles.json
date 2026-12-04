@@ -1,0 +1,22 @@
+{
+  "default": {
+    "watch_severities": ["ELEVATED", "HIGH"],
+    "act_severities": ["HIGH"],
+    "clear_classifications": ["sensor_or_processing_artifact", "normal_but_unusual"],
+    "act_classifications": ["real_event"],
+    "min_windows_for_act": 2,
+    "max_watch_windows": 6,
+    "expire_after_s": 3600,
+    "immediate_act_on_strong_high": true,
+    "strong_evidence_qualities": ["strong"]
+  },
+  "sources": {
+    "f107": {"min_windows_for_act": 1},
+    "geomag_kp": {"min_windows_for_act": 2, "max_watch_windows": 8},
+    "coops_tide": {"min_windows_for_act": 2, "max_watch_windows": 8},
+    "ndbc": {"min_windows_for_act": 2},
+    "solar_wind": {"min_windows_for_act": 2},
+    "geomag_dst": {"min_windows_for_act": 2},
+    "usgs_stream": {"min_windows_for_act": 2}
+  }
+}
