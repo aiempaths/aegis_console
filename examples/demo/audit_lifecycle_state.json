@@ -1,0 +1,19 @@
+{
+  "EXTERNAL": {
+    "action": "ACT",
+    "state": "ACT",
+    "state_key": "EXTERNAL",
+    "source": "EXTERNAL",
+    "severity": "HIGH",
+    "classification": "real_event",
+    "reason": "external ACT driven by: ndbc (demo fixture)",
+    "per_source": {
+      "ndbc": "ACT"
+    },
+    "last_seen_at": "2026-12-16T18:05:00+00:00",
+    "window_started_at": "2026-12-16T18:04:00+00:00",
+    "consecutive_flagged": 3,
+    "policy": "external_fused",
+    "evidence_sha256": null
+  }
+}

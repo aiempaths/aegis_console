@@ -1,0 +1,19 @@
+{
+  "running": true,
+  "cycles": 128,
+  "updated_at": "2026-12-16T18:06:00+00:00",
+  "counts": {
+    "ndbc": 3107,
+    "geomag_dst": 1577,
+    "geomag_kp": 9187,
+    "solar_wind": 53124
+  },
+  "last_errors": null,
+  "ran_this_cycle": [
+    "ndbc"
+  ],
+  "enabled": [
+    "ndbc",
+    "geomag_dst"
+  ]
+}

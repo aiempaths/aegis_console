@@ -1,0 +1,13 @@
+{
+  "run_mode": "demo",
+  "config_sha256": "demo-fixture",
+  "newly_inspected": 3,
+  "operational_actions": {
+    "ACT": 1,
+    "WATCH": 1,
+    "HOLD": 1
+  },
+  "total_lines_seen": 3,
+  "model": "demo",
+  "classification_mode": "rules+demo"
+}

@@ -4,6 +4,31 @@ Trust infrastructure for telemetry-driven decisions — a sanitized public showc
 architecture and its measured performance. No local setup, mock server, or credentials needed
 to read this; everything below describes the system as deployed.
 
+## 60-second quickstart (zero feeds)
+
+```bat
+git clone https://github.com/aiempaths/aegis_console.git
+cd aegis_console
+python -m venv venv
+venv\Scripts\pip install -r requirements.txt   :: venv/bin/pip on unix
+run_demo.bat                                   :: ./run_demo.sh on unix
+:: open http://127.0.0.1:5010
+```
+
+`run_demo` starts the **read-only** console against bundled demo receipts in `examples/demo/` —
+no live feeds, no credentials, writes nothing. You get the service health pills (the engine /
+brain / local-AI pills show Offline until the full stack runs), the fused **EXTERNAL** state
+banner, the ACT / WATCH / HOLD triage queue, and the per-event X-ray. The read-only **Deep Probe**
+(`POST /api/probe`) additionally needs a local Ollama with a model pulled: `ollama pull mistral`.
+
+## Live benchmarks (hash-locked, results-only repos)
+
+- **Geomagnetic GTE** → https://github.com/aiempaths/geomag-gte-eval — SHA-256-locked holdout +
+  external-event results for space-weather / ocean feeds (NOAA SWPC Dst/Kp, NDBC buoys)
+- **Industrial PM GTE** → https://github.com/aiempaths/industrial-pm-gte-eval — SHA-256-locked
+  holdout results on public machine-health datasets (UCI hydraulic system condition monitoring,
+  NASA IMS run-to-failure bearings)
+
 ## What it does
 
 - Ingests normalized telemetry from free public feeds (space weather, ocean buoys, weather).
@@ -57,16 +82,17 @@ service health pills, a fused **EXTERNAL** state banner, an ACT/WATCH/HOLD triag
 signal barcodes, and a per-event "X-ray" view (waveform, router gauges, evidence card,
 AI summary vs. rule-check ledger, collapsible raw telemetry, read-only deep-probe box).
 
-<!-- Screenshot placeholders — replace with real captures from a live deployment -->
+<!-- Real captures from the live deployment (queue shot from the running system; X-ray with a
+     Deep Probe answer from local Ollama; ACT shot from the bundled demo fixture) -->
 
 ![Console — triage queue and health bar](docs/screenshots/console-queue.png)
-*Placeholder: triage queue + heartbeat bar + external-state banner*
+*Triage queue (ACT/WATCH/HOLD cards with signal bars and router gauges) + health pills + fused EXTERNAL banner*
 
 ![Console — event X-ray drawer](docs/screenshots/console-event-detail.png)
-*Placeholder: event detail with waveform, router gauges, evidence card, AI summary, raw telemetry drawer*
+*Per-event X-ray: decision table, plain-English AI summary vs rule checks, waveform, router gauges, evidence card, and a Deep Probe answer from the local LLM*
 
 ![Console — ACT alert state](docs/screenshots/console-act.png)
-*Placeholder: console in inverted ACT state (matches the desktop toast alert)*
+*Inverted ACT state (matches the desktop toast alert) — from the bundled demo fixture in `examples/demo/`*
 
 ## External-event benchmarks
 

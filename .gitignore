@@ -5,6 +5,7 @@ __pycache__/
 .pytest_cache/
 data/
 *.log
+!examples/demo/*.log
 *.lock
 eval/dev_tuned*/
 eval/live_snapshot/
