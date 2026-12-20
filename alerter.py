@@ -14,7 +14,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-VAULT_DATA = Path(os.getenv("VAULT_DATA_DIR", r"C:\Users\KawaiiToy\Desktop\private_audit_vault\data"))
+VAULT_DATA = Path(os.getenv("VAULT_DATA_DIR", str(ROOT.parent / "private_audit_vault" / "data")))
 RECEIPTS_FILE = Path(os.getenv("RECEIPTS_FILE", str(VAULT_DATA / "audit_results" / "decision_receipts.jsonl")))
 STATE_FILE = Path(os.getenv("ALERT_STATE_FILE", str(VAULT_DATA / "audit_results" / "alert_state.json")))
 TOAST_PS1 = ROOT / "notify_toast.ps1"

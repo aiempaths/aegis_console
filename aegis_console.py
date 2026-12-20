@@ -21,7 +21,7 @@ from pathlib import Path
 from flask import Flask, jsonify, request
 
 ROOT = Path(__file__).resolve().parent
-VAULT_DATA = Path(os.getenv("VAULT_DATA_DIR", r"C:\Users\KawaiiToy\Desktop\private_audit_vault\data"))
+VAULT_DATA = Path(os.getenv("VAULT_DATA_DIR", str(ROOT.parent / "private_audit_vault" / "data")))
 AUDIT_DIR = Path(os.getenv("OUTPUT_AUDIT_DIR", str(VAULT_DATA / "audit_results")))
 RECEIPTS_FILE = Path(os.getenv("RECEIPTS_FILE", str(AUDIT_DIR / "decision_receipts.jsonl")))
 COLLECTOR_STATUS = Path(os.getenv("COLLECTOR_STATUS_FILE", str(VAULT_DATA / "raw" / "collector_status.json")))
